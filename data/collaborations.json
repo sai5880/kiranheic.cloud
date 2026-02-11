@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Rohan Frame",
+    "slug": "poetryoflens",
+    "instagram": "poetryoflens",
+    "profileImage": "/images/creators/poetryoflens.jpg",
+    "bio": "Landscape and travel photographer exploring the unseen corners of India.",
+    "posts": [
+      { "embedUrl": "https://www.instagram.com/p/AAAAA/embed" },
+      { "embedUrl": "https://www.instagram.com/p/BBBBB/embed" }
+    ]
+  },
+  {
+    "name": "abi1mlk",
+    "slug": "abi1mlk",
+    "instagram": "abi1mlk",
+    "profileImage": "/images/creators/abi1mlk.jpg",
+    "bio": "Capturing big stories found in nature's smallest details.",
+    "posts": [
+      { "embedUrl": "https://www.instagram.com/p/AAAAA/embed" },
+      { "embedUrl": "https://www.instagram.com/p/BBBBB/embed" }
+    ]
+  },
+  {
+    "name": "howitfelt_2",
+    "slug": "howitfelt_2",
+    "instagram": "howitfelt_2",
+    "profileImage": "/images/creators/howitfelt_2.jpg",
+    "bio": "Visual stories found in the chaos of streets and the silence of nature.",
+    "posts": [
+      { "embedUrl": "https://www.instagram.com/p/AAAAA/embed" },
+      { "embedUrl": "https://www.instagram.com/p/BBBBB/embed" }
+    ]
+  },
+  {
+    "name": "ᴡɪʟʟ-ɪᴀᴍ",
+    "slug": "ᴡɪʟʟ-ɪᴀᴍ",
+    "instagram": "willclicks_",
+    "profileImage": "/images/creators/willclicks_.jpg",
+    "bio": "Photographer from Kerala, capturing urban stories through raw, unfiltered moments.",
+    "posts": [
+      { "permalink": "https://www.instagram.com/p/DUk5zUuEi0v/" },
+      { "embedUrl": "https://www.instagram.com/p/YYYYY/embed" }
+    ]
+  },
+  {
+    "name": "lens.filmatics_",
+    "slug": "lens.filmatics_",
+    "instagram": "priyalens",
+    "profileImage": "/images/creators/lensfilmatics_.jpg",
+    "bio": "Portrait artist and visual storyteller. Finding beauty in stillness and light.",
+    "posts": [
+      { "embedUrl": "https://www.instagram.com/p/ZZZZZ/embed" }
+    ]
+  }
+]
+
